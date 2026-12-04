@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b6ff3b"/>
+    </marker>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#21d4fd"/>
+    </marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b7c"/>
+    </marker>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#76b900"/><stop offset="1" stop-color="#21d4fd"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="9" height="9" rx="1.5" fill="#76b900" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="660" rx="18" fill="#070a0f"/>
+  <text x="40" y="50" font-size="26" font-weight="700" fill="#ffffff">Full circle: <tspan fill="#b6ff3b">the Audio Engine, then and now</tspan></text>
+  <rect x="40" y="64" width="1120" height="3" fill="url(#bar)"/>
+
+  <!-- ================= LEFT: 1995 ================= -->
+  <g>
+    <rect x="30" y="86" width="560" height="520" rx="12" fill="#0b1118" stroke="#1f2a36"/>
+    <text x="50" y="116" font-size="17" font-weight="700" fill="#b6ff3b">1995 · STG2000 (NVIDIA NV1)</text>
+    <text x="50" y="136" font-size="12" fill="#7d8a99">one chip for 2D/3D, video, sound and Sega Saturn pads</text>
+
+    <!-- PCI bus -->
+    <rect x="44" y="160" width="16" height="400" rx="3" fill="#1a2430" stroke="#2c3a48"/>
+    <text x="57" y="360" font-size="12" fill="#9aa7b5" transform="rotate(-90 57 360)" text-anchor="middle">PCI bus</text>
+
+    <!-- chip -->
+    <rect x="78" y="152" width="330" height="420" rx="8" fill="#0f1720" stroke="#3a4a5a" stroke-dasharray="5 4"/>
+    <text x="243" y="172" font-size="13" font-weight="700" fill="#cfd8e3" text-anchor="middle">STG2000 Multimedia Accelerator</text>
+
+    <!-- NV BUS -->
+    <circle cx="250" cy="355" r="58" fill="#121c26" stroke="#5b6b7c" stroke-width="1.5"/>
+    <text x="250" y="351" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="middle">NV BUS</text>
+    <text x="250" y="369" font-size="11" fill="#9aa7b5" text-anchor="middle">600 MB/s packets</text>
+
+    <g font-size="12" fill="#cfd8e3" text-anchor="middle">
+      <rect x="205" y="190" width="90" height="38" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="250" y="214">VGA</text>
+      <rect x="92" y="235" width="82" height="34" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="133" y="257">FIFO</text>
+      <rect x="92" y="335" width="82" height="42" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="133" y="353">Host bus</text><text x="133" y="368">interface</text>
+      <rect x="92" y="440" width="82" height="34" rx="5" fill="#111a24" stroke="#21d4fd" stroke-width="1.5"/><text x="133" y="462">DMA</text>
+      <rect x="316" y="235" width="82" height="42" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="357" y="253">Memory</text><text x="357" y="268">interface</text>
+      <rect x="316" y="410" width="82" height="42" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="357" y="428">Graphics &amp;</text><text x="357" y="443">video engine</text>
+    </g>
+    <!-- Audio engine (the star) -->
+    <rect x="190" y="480" width="120" height="58" rx="6" fill="#16220a" stroke="#b6ff3b" stroke-width="2" filter="url(#glow)"/>
+    <text x="250" y="505" font-size="14" font-weight="700" fill="#b6ff3b" text-anchor="middle">Audio Engine</text>
+    <text x="250" y="523" font-size="11" fill="#cfe7a0" text-anchor="middle">350 MIPS · 32 voices</text>
+
+    <!-- spokes -->
+    <g stroke="#5b6b7c" stroke-width="1.5">
+      <line x1="250" y1="228" x2="250" y2="297"/>
+      <line x1="174" y1="356" x2="192" y2="356"/>
+      <line x1="174" y1="262" x2="210" y2="315"/>
+      <line x1="316" y1="262" x2="292" y2="314"/>
+      <line x1="316" y1="425" x2="295" y2="395"/>
+      <line x1="133" y1="269" x2="133" y2="335"/>
+      <line x1="133" y1="377" x2="133" y2="440"/>
+    </g>
+    <line x1="174" y1="452" x2="212" y2="397" stroke="#21d4fd" stroke-width="2"/>
+    <line x1="250" y1="413" x2="250" y2="480" stroke="#b6ff3b" stroke-width="2.5"/>
+    <line x1="60" y1="457" x2="92" y2="457" stroke="#21d4fd" stroke-width="2" marker-end="url(#ac)"/>
+
+    <!-- DRAM -->
+    <rect x="440" y="196" width="134" height="58" rx="6" fill="#111a24" stroke="#2c3a48"/>
+    <text x="507" y="220" font-size="13" fill="#cfd8e3" text-anchor="middle">1–4 MB DRAM</text>
+    <text x="507" y="238" font-size="11" fill="#7d8a99" text-anchor="middle">frame buffer</text>
+    <line x1="398" y1="256" x2="440" y2="226" stroke="#5b6b7c" stroke-width="2" marker-end="url(#ad)" marker-start="url(#ad)"/>
+    <text x="414" y="232" font-size="10" fill="#7d8a99">64</text>
+
+    <!-- Host RAM note -->
+    <text x="72" y="590" font-size="11.5" fill="#21d4fd">wavetable: host RAM → PCI → DMA (a 6 MB bank won't fit in 1–4 MB)</text>
+
+    <!-- ASGP / CODEC -->
+    <rect x="430" y="420" width="70" height="78" rx="6" fill="#111a24" stroke="#b6ff3b" stroke-width="1.5"/>
+    <text x="465" y="455" font-size="13" fill="#cfd8e3" text-anchor="middle">ASGP</text>
+    <text x="465" y="472" font-size="10" fill="#7d8a99" text-anchor="middle">+ Saturn</text>
+    <text x="465" y="485" font-size="10" fill="#7d8a99" text-anchor="middle">pads</text>
+    <rect x="512" y="420" width="66" height="78" rx="6" fill="#111a24" stroke="#b6ff3b" stroke-width="1.5"/>
+    <text x="545" y="455" font-size="12" fill="#cfd8e3" text-anchor="middle">CODEC</text>
+    <text x="545" y="470" font-size="12" fill="#cfd8e3" text-anchor="middle">/ DAC</text>
+    <path d="M310,509 L380,509 L380,470 L428,470" fill="none" stroke="#b6ff3b" stroke-width="2.5" marker-end="url(#ag)"/>
+    <text x="388" y="502" font-size="10" fill="#cfe7a0">8 bit</text>
+    <line x1="500" y1="459" x2="510" y2="459" stroke="#b6ff3b" stroke-width="2.5"/>
+    <line x1="545" y1="498" x2="545" y2="530" stroke="#b6ff3b" stroke-width="2.5" marker-end="url(#ag)"/>
+    <text x="545" y="548" font-size="12" font-weight="700" fill="#b6ff3b" text-anchor="middle">Line out ♪</text>
+  </g>
+
+  <!-- ================= RIGHT: 2026 ================= -->
+  <g>
+    <rect x="610" y="86" width="560" height="520" rx="12" fill="#0b1118" stroke="#1f2a36"/>
+    <text x="630" y="116" font-size="17" font-weight="700" fill="#21d4fd">2026 · NV1 CUDA Player on an RTX GPU</text>
+    <text x="630" y="136" font-size="12" fill="#7d8a99">the same job, every 10.7 ms, as a CUDA kernel launch</text>
+
+    <!-- CPU -->
+    <rect x="628" y="152" width="170" height="420" rx="8" fill="#0f1720" stroke="#3a4a5a" stroke-dasharray="5 4"/>
+    <text x="713" y="172" font-size="13" font-weight="700" fill="#cfd8e3" text-anchor="middle">CPU · Rust</text>
+    <g font-size="12" fill="#cfd8e3" text-anchor="middle">
+      <rect x="642" y="190" width="142" height="40" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="713" y="215">MIDI sequencer</text>
+      <rect x="642" y="262" width="142" height="44" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="713" y="281">voice state</text><text x="713" y="297" font-size="10.5" fill="#7d8a99">pos · ADSR · LFO</text>
+      <rect x="642" y="410" width="142" height="54" rx="5" fill="#111a24" stroke="#2c3a48"/><text x="713" y="431">reverb · chorus</text><text x="713" y="448">crunch · limiter</text>
+      <rect x="642" y="490" width="142" height="36" rx="5" fill="#111a24" stroke="#b6ff3b" stroke-width="1.5"/><text x="713" y="513">WASAPI</text>
+    </g>
+    <line x1="713" y1="230" x2="713" y2="260" stroke="#5b6b7c" stroke-width="1.5" marker-end="url(#ad)"/>
+    <line x1="713" y1="464" x2="713" y2="488" stroke="#b6ff3b" stroke-width="2.5" marker-end="url(#ag)"/>
+    <line x1="713" y1="526" x2="713" y2="550" stroke="#b6ff3b" stroke-width="2.5" marker-end="url(#ag)"/>
+    <text x="713" y="566" font-size="12" font-weight="700" fill="#b6ff3b" text-anchor="middle">speakers ♪</text>
+
+    <!-- PCIe -->
+    <rect x="812" y="160" width="16" height="400" rx="3" fill="#1a2430" stroke="#2c3a48"/>
+    <text x="825" y="360" font-size="12" fill="#9aa7b5" transform="rotate(-90 825 360)" text-anchor="middle">PCIe</text>
+
+    <!-- GPU -->
+    <rect x="842" y="152" width="314" height="420" rx="8" fill="#0f1720" stroke="#3a4a5a" stroke-dasharray="5 4"/>
+    <text x="999" y="172" font-size="13" font-weight="700" fill="#cfd8e3" text-anchor="middle">RTX GPU</text>
+
+    <rect x="858" y="186" width="282" height="56" rx="6" fill="#111a24" stroke="#21d4fd" stroke-width="1.5"/>
+    <text x="999" y="210" font-size="13" fill="#cfd8e3" text-anchor="middle">VRAM · reused 8 MB slot</text>
+    <text x="999" y="228" font-size="11" fill="#7d8a99" text-anchor="middle">wavetable, int16 (one copy per bank switch)</text>
+
+    <rect x="858" y="270" width="282" height="128" rx="6" fill="#16220a" stroke="#b6ff3b" stroke-width="2" filter="url(#glow)"/>
+    <rect x="866" y="316" width="266" height="74" fill="url(#grid)"/>
+    <text x="999" y="294" font-size="14" font-weight="700" fill="#b6ff3b" text-anchor="middle">CUDA kernel nv1_rt</text>
+    <text x="999" y="311" font-size="11" fill="#cfe7a0" text-anchor="middle">1 thread = 1 voice × 1 sample · up to 32 × 512</text>
+
+    <rect x="858" y="420" width="282" height="40" rx="6" fill="#111a24" stroke="#2c3a48"/>
+    <text x="999" y="445" font-size="12" fill="#cfd8e3" text-anchor="middle">dry · reverb · chorus buses</text>
+
+    <rect x="858" y="490" width="282" height="64" rx="6" fill="#111a24" stroke="#5b6b7c" stroke-dasharray="4 3"/>
+    <text x="999" y="515" font-size="12.5" fill="#cfd8e3" text-anchor="middle">WebView2 UI (the glow)</text>
+    <text x="999" y="533" font-size="11" fill="#7d8a99" text-anchor="middle">~16 % GPU vs ~1 % for the music</text>
+
+    <!-- flows -->
+    <line x1="999" y1="242" x2="999" y2="268" stroke="#21d4fd" stroke-width="2" marker-end="url(#ac)"/>
+    <line x1="999" y1="398" x2="999" y2="418" stroke="#b6ff3b" stroke-width="2.5" marker-end="url(#ag)"/>
+    <path d="M784,284 L856,320" fill="none" stroke="#5b6b7c" stroke-width="2" marker-end="url(#ad)"/>
+    <path d="M858,440 L786,437" fill="none" stroke="#b6ff3b" stroke-width="2.5" marker-end="url(#ag)"/>
+  </g>
+
+  <text x="40" y="636" font-size="11.5" fill="#5b6b7c">Left: simplified redraw of the STG2000 block diagram. Right: this player. NVIDIA dropped the Audio Engine after NV1 — this puts it back on the GPU.</text>
+</svg>
