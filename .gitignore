@@ -1,0 +1,14 @@
+/target/
+# Sound banks are NOT redistributable — bring your own (see README)
+*.BNK
+*.bnk
+*.dls
+*.DLS
+nv1-banks/*
+!nv1-banks/README.txt
+# rendered audio / scratch
+*.wav
+*.mp3
+*.mid
+!assets/demo.mid
+__pycache__/
