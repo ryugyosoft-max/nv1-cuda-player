@@ -12,6 +12,28 @@ zip を展開して `NV1Player.exe` を起動するだけ。インストール�
 
 > 10 KB の MIDI を鳴らすのに GPU を使う、世界一アホな MIDI プレーヤーです。
 
+## Full circle / 一周して元の場所へ
+
+![The STG2000 (NV1) Audio Engine in 1995 next to this player's CUDA kernel in 2026](docs/images/then-and-now.svg)
+
+The NV1 was more than a graphics chip. The STG2000 put an **Audio Engine** on the same internal 600 MB/s "NV BUS" as
+the graphics and video engine: one chip for 2D/3D, video, wavetable sound and even Sega Saturn game pads. It tried to
+do everything at once, and NVIDIA's next chip, the RIVA 128, dropped the sound and did graphics only. Every NVIDIA GPU
+since has descended from that decision.
+
+This player puts the sound back on the graphics chip. Thirty years on, even the memory has swapped places. The 6 MB
+Large bank was bigger than the board's 1–4 MB of DRAM, so the wavetable had to stay in host memory and reach the chip
+over PCI. Now the whole bank sits in VRAM, and the CPU only keeps the books.
+
+NV1 は単なるグラフィックチップではありませんでした。STG2000 は、グラフィック／ビデオエンジンと同じ内部バス
+「NV BUS」（600 MB/s）に **Audio Engine** を載せていました。2D/3D、ビデオ、Wavetable の音、さらにセガサターンの
+パッドまで、1 つのチップで全部こなそうとしたのです。欲張りすぎたこの設計は続かず、次の RIVA 128 では音を外して
+グラフィック専用になりました。それ以降の NVIDIA の GPU は、すべてこの決断の上にあります。
+
+このプレーヤーは、その音をもう一度グラフィックチップに戻したものです。30 年たって、置き場所まで入れ替わりました。
+当時は 6 MB の Large バンクがボードの 1〜4 MB の DRAM に入りきらず、Wavetable はホストのメモリに置いて
+PCI 経由でチップに送るしかありませんでした。今はバンクがまるごと VRAM に載り、CPU は帳簿付けをするだけです。
+
 ## Useless spec sheet / 無駄スペック表
 
 | | |
@@ -131,28 +153,6 @@ CUDA カーネル `nv1_rt`（1 スレッド = 1 ボイス × 1 サンプル。VR
 UI は WebView2 のウィンドウで、ローカルの HTTP API（127.0.0.1 のみ）で音源とやり取りします。
 `tools/python/` には最初に作った Python 版（バンクの読み込み、CPU 版の基準レンダラー、CuPy 版エンジン）が入っています。
 Rust 版の音は、この基準レンダラーと ±1 LSB まで一致することを確認しています。
-
-## Full circle / 一周して元の場所へ
-
-![The STG2000 (NV1) Audio Engine in 1995 next to this player's CUDA kernel in 2026](docs/images/then-and-now.svg)
-
-The NV1 was more than a graphics chip. The STG2000 put an **Audio Engine** on the same internal 600 MB/s "NV BUS" as
-the graphics and video engine: one chip for 2D/3D, video, wavetable sound and even Sega Saturn game pads. It tried to
-do everything at once, and NVIDIA's next chip, the RIVA 128, dropped the sound and did graphics only. Every NVIDIA GPU
-since has descended from that decision.
-
-This player puts the sound back on the graphics chip. Thirty years on, even the memory has swapped places. The 6 MB
-Large bank was bigger than the board's 1–4 MB of DRAM, so the wavetable had to stay in host memory and reach the chip
-over PCI. Now the whole bank sits in VRAM, and the CPU only keeps the books.
-
-NV1 は単なるグラフィックチップではありませんでした。STG2000 は、グラフィック／ビデオエンジンと同じ内部バス
-「NV BUS」（600 MB/s）に **Audio Engine** を載せていました。2D/3D、ビデオ、Wavetable の音、さらにセガサターンの
-パッドまで、1 つのチップで全部こなそうとしたのです。欲張りすぎたこの設計は続かず、次の RIVA 128 では音を外して
-グラフィック専用になりました。それ以降の NVIDIA の GPU は、すべてこの決断の上にあります。
-
-このプレーヤーは、その音をもう一度グラフィックチップに戻したものです。30 年たって、置き場所まで入れ替わりました。
-当時は 6 MB の Large バンクがボードの 1〜4 MB の DRAM に入りきらず、Wavetable はホストのメモリに置いて
-PCI 経由でチップに送るしかありませんでした。今はバンクがまるごと VRAM に載り、CPU は帳簿付けをするだけです。
 
 ## Disclaimer / 免責事項
 
